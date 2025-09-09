@@ -1,0 +1,6 @@
+{
+    "your-gemini-Api-Key": "AIzaSyBa_VkcfObpRSBYIt0Wf1FdpCSAfbJWUaE",
+    "mongoURI": "mongodb://localhost:27017/",
+    "jwtSecret": "Saiakash@15",
+    "port": "3000"
+}
